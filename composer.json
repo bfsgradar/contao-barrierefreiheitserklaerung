@@ -1,0 +1,45 @@
+{
+    "name": "bfsgradar/contao-barrierefreiheitserklaerung",
+    "description": "Barrierefreiheitserklärung nach § 14 BFSG für Contao: Inhaltselement mit den Angaben nach Anlage 3 BFSG (auch BaFG, Österreich). German accessibility statement for businesses (European Accessibility Act).",
+    "type": "contao-bundle",
+    "license": "GPL-2.0-or-later",
+    "keywords": [
+        "contao",
+        "barrierefreiheitserklärung",
+        "barrierefreiheit",
+        "bfsg",
+        "bafg",
+        "accessibility statement",
+        "european accessibility act",
+        "wcag"
+    ],
+    "homepage": "https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator?utm_source=contao#contao",
+    "authors": [
+        {
+            "name": "BFSG-Radar",
+            "homepage": "https://bfsgradar.de"
+        }
+    ],
+    "support": {
+        "docs": "https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator?utm_source=contao#contao",
+        "issues": "https://github.com/bfsgradar/contao-barrierefreiheitserklaerung/issues"
+    },
+    "require": {
+        "php": ">=8.1",
+        "contao/core-bundle": "^5.3 || ^6.0"
+    },
+    "require-dev": {
+        "contao/manager-plugin": "^2.0"
+    },
+    "conflict": {
+        "contao/manager-plugin": "<2.0 || >=3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bfsgradar\\ContaoBarrierefreiheitserklaerung\\": "src/"
+        }
+    },
+    "extra": {
+        "contao-manager-plugin": "Bfsgradar\\ContaoBarrierefreiheitserklaerung\\ContaoManager\\Plugin"
+    }
+}

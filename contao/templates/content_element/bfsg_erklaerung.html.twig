@@ -1,0 +1,29 @@
+{% extends "@Contao/content_element/_base.html.twig" %}
+{% trans_default_domain 'bfsg_erklaerung' %}
+
+{% block content %}
+{% if fehlend %}
+    <p>{{ 'unvollstaendig'|trans }}</p>
+{% else %}
+    <div style="hyphens:auto;overflow-wrap:break-word">
+        <p>{{ 'geltung'|trans({'{website}': erklaerung.website, '{unternehmen}': erklaerung.unternehmen}) }} {{ ('recht_' ~ erklaerung.land)|trans }}</p>
+        <h{{ stufe }}>{{ 'leistung'|trans }}</h{{ stufe }}>
+        <p>{{ erklaerung.leistung|nl2br }}</p>
+        <h{{ stufe }}>{{ 'umsetzung'|trans }}</h{{ stufe }}>
+        <p>{% if erklaerung.umsetzung %}{{ erklaerung.umsetzung|nl2br }}{% else %}{{ 'umsetzung_standard'|trans }}{% endif %}</p>
+        <h{{ stufe }}>{{ 'stand'|trans }}</h{{ stufe }}>
+        <p>{{ ('stand_' ~ erklaerung.stand)|trans }}</p>
+        {% if erklaerung.barrieren %}
+            <h{{ stufe }}>{{ 'barrieren'|trans }}</h{{ stufe }}>
+            <ul>{% for barriere in erklaerung.barrieren %}<li>{{ barriere }}</li>{% endfor %}</ul>
+        {% endif %}
+        <h{{ stufe }}>{{ 'kontakt'|trans }}</h{{ stufe }}>
+        <p>{{ 'kontakt_text'|trans }}</p>
+        <p>{{ erklaerung.unternehmen }}<br>{{ erklaerung.anschrift }}<br>{{ 'email'|trans }}: <a href="mailto:{{ erklaerung.email }}">{{ erklaerung.email }}</a>{% if erklaerung.telefon %}<br>{{ 'telefon'|trans }}: {{ erklaerung.telefon }}{% endif %}</p>
+        <h{{ stufe }}>{{ 'behoerde'|trans }}</h{{ stufe }}>
+        <p>{{ ('behoerde_' ~ erklaerung.land)|trans }}</p>
+        <p>{{ 'datum'|trans }}: {{ erklaerung.datum|date('datum_format'|trans) }}</p>
+        {% if erklaerung.hinweis %}<p><a href="https://bfsgradar.de/tools/barrierefreiheitserklaerung-generator">{{ 'hinweis'|trans }}</a></p>{% endif %}
+    </div>
+{% endif %}
+{% endblock %}
