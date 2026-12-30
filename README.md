@@ -33,7 +33,7 @@ Die Texte erscheinen in der Sprache des Startpunkts (Deutsch oder Englisch). Eig
 
 ## Geprüft
 
-Am 30.12.2026 mit Contao 5.3.57 (PHP 8.3) und 6.0.10 (PHP 8.4), MariaDB 11: im Backend anlegen, ausfüllen und speichern, Pflichtfelder, deutsche und englische Ausgabe, BFSG und BaFG, unvollständige Angaben, HTML in den Eingaben. Die Ausgabe bei 320 und 1280 px mit axe ohne Fund. Nicht geprüft: Contao 5.4 bis 5.7, Installation über den Contao Manager, eigene Themes.
+Am 30.12.2026 mit Contao 5.3.57 (PHP 8.3), 5.7.20 und 6.0.10 (PHP 8.4), MariaDB 11: im Backend anlegen, ausfüllen und speichern, Pflichtfelder, deutsche und englische Ausgabe, BFSG und BaFG, unvollständige Angaben, HTML in den Eingaben. Die Ausgabe bei 320 und 1280 px mit axe ohne Fund. Nicht geprüft: Contao 5.4 bis 5.6, PHP 8.1, Installation über den Contao Manager, eigene Themes.
 
 ## Welche Barrieren gehören in die Liste?
 
